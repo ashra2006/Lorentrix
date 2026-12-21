@@ -1,0 +1,32 @@
+*{box-sizing:border-box}
+body{margin:0;color:#003d48;font:1.06rem/1.6 "Segoe UI",Arial,sans-serif;background:#fff;--pad:max(6vw,(100vw - 1240px)/2)}
+a{color:inherit;text-underline-offset:.24em}
+a:hover{color:#00726f}
+a:focus-visible,summary:focus-visible{outline:3px solid #0a9488;outline-offset:5px}
+header,footer,.links{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap}
+header,footer{padding:18px var(--pad)}
+header{border-bottom:1px solid #d8e6e5}
+header nav{display:flex;align-items:center;gap:22px}
+.logo{display:block;width:144px;height:32px;background:url('/assets/brand.webp') left 35%/100% auto no-repeat;filter:url(#logo-cutout) brightness(0) invert(18%) sepia(42%) saturate(1648%) hue-rotate(145deg)}
+.cta{background:#003d48;color:white;font-size:1rem;border-radius:50px;display:inline-block;padding:12px 22px;text-decoration:none;font-weight:600}
+.cta:hover{background:#64e2d1;color:#003d48}
+section{padding:clamp(44px,6vw,88px) var(--pad)}
+.intro,.work{display:grid;grid-template-columns:minmax(0,1.18fr) minmax(0,1fr);align-items:center;gap:6vw}
+.work{background:#eaf6f5;align-items:start}
+.intro img{width:100%;height:clamp(340px,36vw,500px);object-fit:cover;border-radius:0 72px}
+h1,h2{font-weight:500;line-height:1.07;letter-spacing:-.045em;margin:18px 0 22px;text-wrap:balance}
+h1{font-size:clamp(2.35rem,4.5vw,4.75rem)}
+h2{font-size:clamp(1.8rem,3vw,3.2rem)}
+small{font-size:.8rem;color:#006e74;letter-spacing:.12em;font-weight:bold;text-transform:uppercase}
+p{max-width:66ch;color:#36565d;margin:0 0 24px}
+.intro p{font-size:1.2rem}
+ul{margin:0;padding:0;list-style:none}
+li,details{border-top:1px solid #aecfcd;padding:16px 0}
+li strong{display:block}
+summary{font-size:1.2rem;cursor:pointer;font-weight:600}
+details p{margin:12px 0 0}
+.links{justify-content:start;gap:12px 32px}
+footer{background:#003d48;color:white;padding-block:34px}
+footer a:hover{color:#64e2d1}
+@media(max-width:800px){.intro,.work{grid-template-columns:1fr;gap:32px}.intro img{height:auto;aspect-ratio:1.5}.logo{width:115px}header nav{font-size:.9rem;gap:12px}header .cta{padding:9px 14px}}
+@media(prefers-reduced-motion:no-preference){.intro>*,.work>*{animation:rise .7s ease-out both}@keyframes rise{from{opacity:0;transform:translateY(24px)}to{opacity:1;transform:none}}}
